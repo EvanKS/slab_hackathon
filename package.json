@@ -1,0 +1,13 @@
+{
+  "name": "subsense",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "youtubeSubscription.js",
+  "scripts": {
+    "start": "node server.js",
+    "test:audit": "node agents/test.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
