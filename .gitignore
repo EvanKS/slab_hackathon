@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables / API keys - NEVER commit these
+.env
+.env.local
+.env.*.local
+
+# Webcmd local data - contains login sessions/cookies, must stay local
+.webcmd/
+*.webcmd/
+
+# Build output
+dist/
+build/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Antigravity/agent scratch files
+.gemini/
+.claude/
