@@ -2,10 +2,11 @@
 node_modules/
 package-lock.json
 
-# Environment variables / API keys - NEVER commit these
+# Environment variables & secrets
 .env
 .env.local
-.env.*.local
+.env.*
+*.local
 
 # Webcmd local data - contains login sessions/cookies, must stay local
 .webcmd/
@@ -15,16 +16,20 @@ package-lock.json
 dist/
 build/
 
-# OS/editor files
+# OS / Editor files
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
 
 # Logs
+logs/
 *.log
 npm-debug.log*
 
-# Antigravity/agent scratch files
+# System & IDE files
+.system_generated/
+scratch/
+.agents/cache/
 .gemini/
 .claude/
